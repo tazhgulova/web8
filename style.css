@@ -1,0 +1,283 @@
+/* ========== FONT & BASE ========== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@600;700&family=Pacifico&display=swap');
+
+:root {
+  --light-blue: #9bbbcf;
+  --sage: #d9dcd6;
+  --brown: #5a3825;
+  --muted-brown: #7c5b45;
+  --border: #dcdcdc;
+  --white: #ffffff;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--rgb(119, 177, 239));
+  color: var(--brown);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+
+/* ========== TYPOGRAPHY CONSISTENCY ========== */
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+  color: var(--brown);
+  letter-spacing: 0.3px;
+}
+
+p, span, li, a {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--muted-brown);
+  line-height: 1.6;
+}
+
+/* ===== Light Blue Navbar for Products, Cart, Checkout ===== */
+body.lightblue-nav header,
+body.lightblue-nav nav,
+body.lightblue-nav .navbar {
+  background-color: #a9c8d8 !important; /* pastel light blue */
+  transition: background-color 0.3s ease;
+}
+
+body.lightblue-nav header *,
+body.lightblue-nav nav *,
+body.lightblue-nav .navbar * {
+  color: #4b2e0d !important; /* brown text */
+}
+
+body.lightblue-nav .navbar a:hover {
+  color: #2f1e08 !important;
+}
+
+body.lightblue-nav .learn-more {
+  border: 1px solid #4b2e0d !important;
+  color: #4b2e0d !important;
+}
+
+body.lightblue-nav .learn-more:hover {
+  background-color: #4b2e0d !important;
+  color: #fff !important;
+}
+
+
+/* ========== NAVBAR ========== */
+.navbar {
+  background-color: transparent;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: var(--light-blue);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.9rem;
+  color: var(--brown) !important;
+}
+
+.nav-link {
+  color: var(--muted-brown);
+  margin-left: 1rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--brown);
+}
+
+.btn-outline-dark {
+  border: 1.5px solid var(--brown);
+  border-radius: 50px;
+  color: var(--brown);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--brown);
+  color: var(--white);
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  padding-top: 8rem;
+  padding-bottom: 5rem;
+  background-color: var(--light-blue);
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  color: var(--brown);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: var(--muted-brown);
+}
+
+.hero-bg-block {
+  position: absolute;
+  background-color: var(--sage);
+  width: 80%;
+  height: 60%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  border-radius: 1rem;
+  z-index: 0;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 750px;
+  border-radius: 20px;
+}
+
+/* ========== SECTIONS ========== */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: var(--brown);
+}
+
+.text-muted {
+  color: var(--muted-brown) !important;
+}
+
+/* ========== PRODUCT CARDS ========== */
+.card {
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+  background-color: var(--white);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+  border-radius: 1rem 1rem 0 0;
+  object-fit: cover;
+  height: 220px;
+}
+
+/* ========== TRUSTED BY SECTION ========== */
+.trusted-by {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.trusted-by h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--brown);
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+.trusted-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px; /* space between logos */
+  flex-wrap: wrap;
+}
+
+.trusted-logos img {
+  width: 120px; /* increased size */
+  height: auto;
+  object-fit: contain;
+  filter: brightness(0.9);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.trusted-logos img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.1);
+}
+
+
+/* ========== CATEGORY CARD IMAGE SIZE ========== */
+.popular-categories .card-img-top {
+  height: 280px; /* increased height for larger images */
+  object-fit: cover;
+  border-radius: 0.8rem 0.8rem 0 0;
+  transition: transform 0.3s ease;
+}
+
+.popular-categories .card:hover .card-img-top {
+  transform: scale(1.03);
+}
+
+
+.price {
+  color: var(--brown);
+  font-weight: 600;
+}
+
+.badge {
+  border-radius: 50px;
+  background-color: var(--brown);
+  color: var(--white);
+}
+
+/* ========== TABLE ========== */
+table {
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--brown);
+}
+
+.table td {
+  color: var(--muted-brown);
+}
+
+/* ========== FORM ELEMENTS ========== */
+.form-control {
+  border-radius: 0.6rem;
+  border: 1px solid var(--border);
+  color: var(--brown);
+}
+
+.form-control:focus {
+  border-color: var(--brown);
+  box-shadow: 0 0 0 0.2rem rgba(90, 56, 37, 0.2);
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: transparent;
+  border-top: 1px solid var(--border);
+  color: var(--muted-brown);
+  font-size: 0.9rem;
+  padding: 2rem 0;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-bg-block {
+    width: 90%;
+  }
+}
